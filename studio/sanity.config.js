@@ -4,7 +4,7 @@ import { schemaTypes } from "./schemaTypes";
 export default defineConfig({
   name: "default",
   title: "Okubo – Painel",
-  projectId: "SEU_PROJECT_ID",
+  projectId: "jgjyjyib",
   dataset: "production",
   plugins: [
     structureTool({

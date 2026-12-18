@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Okubo Photographer — Narrativas Visuais</title>
+    <meta
+      name="claude:search"
+      content="Landing page de fotógrafo (Naoki Okubo, @okubofoto) com foto de capa em tela cheia com efeito de profundidade, portfólio filtrável, pacotes de retratos, lifestyle e casamentos com preços, e formulário que abre o WhatsApp. Visual verde escuro com tons creme e vermelho, inspirado nos anos 2000."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="lg" href="#" aria-label="Okubo – Narrativas Visuais"
+        ><img alt="Logo Okubo" src="assets/logo.png" /></a
+      ><a class="btn" href="#contato" style="padding: 10px 20px; font-size: 14px">Reservar data</a>
+    </nav>
+    <header class="hero">
+      <div class="t">
+        <span class="serif" style="font-size: 14px; margin-bottom: 10px">PHOTOGRAPHER · 2026</span>
+        <h1>Okubo</h1>
+      </div>
+      <div class="hbg" id="hf" data-k="hero"></div>
+      <div class="b">
+        <p
+          id="tag"
+          class="serif"
+          style="letter-spacing: 0.08em; font-style: italic; font-size: 24px"
+        >
+          Fotografar é guardar aquilo que o tempo inevitavelmente leva.
+        </p>
+        <div>
+          <a class="btn" href="#contato">Quero fotografar</a>
+          <a class="btn o" href="#pacotes">Ver pacotes</a>
+        </div>
+      </div>
+    </header>
+    <div class="mq">
+      <div>
+        <span>Retratos</span
+        >✦<span>Lifestyle</span>✦<span>Casais</span>✦<span>Casamentos</span>✦<span>Still</span>✦<span>Retratos</span>✦<span>Lifestyle</span>✦<span>Casais</span>✦<span>Casamentos</span>✦<span>Still</span>✦
+      </div>
+    </div>
+
+    <section id="sobre">
+      <div class="w sob">
+        <div class="stack rv">
+          <div class="ph" id="sf1" data-k="o002"></div>
+          <div class="ph" id="sf2" data-k="o001"></div>
+        </div>
+        <div class="rv">
+          <span class="serif" style="font-size: 13px">NARRATIVAS VISUAIS</span>
+          <h2 style="margin: 12px 0 22px">Eu <br />fotografo</h2>
+          <p id="s1">
+            Sou Naoki Okubo. Meu trabalho transita entre retratos, lifestyle, casais e eventos,
+            procurando encontrar beleza nas coisas que acontecem naturalmente: um olhar, um
+            movimento, uma presença, um instante que não volta.
+          </p>
+          <br />
+          <p id="s2">
+            Minha fotografia é atravessada por referências dos anos 2000, cores vivas, luz orgânica
+            e tons verdes. Imagens com vida, personalidade e a sensação de uma memória que acabou de
+            acontecer.
+          </p>
+          <div class="pts">
+            <div>15–45<small>fotos editadas</small></div>
+            <div>5<small>tipos de ensaio</small></div>
+            <div>@okubofoto<small>Instagram</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="w">
+        <h2 class="rv">Portfólio</h2>
+        <p class="rv" style="margin-top: 16px; max-width: 600px; opacity: 0.85">
+          Uma seleção de trabalhos: estas são apenas algumas das fotos. Cada ensaio é único, e há
+          muito mais no Instagram
+          <a href="https://instagram.com/okubofoto" target="_blank" rel="noopener">@okubofoto</a>.
+        </p>
+        <div class="tabs" id="tabs">
+          <button class="on" data-c="all">Tudo</button
+          ><button data-c="ret">Retratos & Lifestyle</button
+          ><button data-c="cas">Casais & Casamentos</button><button data-c="stl">Still</button>
+        </div>
+        <div class="car" id="car">
+          <button class="nav prev" type="button" aria-label="Fotos anteriores">‹</button>
+          <div class="track" id="gal"></div>
+          <button class="nav next" type="button" aria-label="Próximas fotos">›</button>
+        </div>
+        <p class="hint">Deslize para ver mais · toque na foto para ampliar</p>
+      </div>
+    </section>
+
+    <section id="pacotes" style="background: var(--g2)">
+      <div class="w">
+        <h2 class="rv">Investimento</h2>
+        <p style="margin-top: 14px; max-width: 560px">
+          O valor de cada pacote está de acordo com a quantidade de fotos entregues ao final.
+          Escolha o que melhor te atende.
+        </p>
+        <h2 style="font-size: clamp(34px, 5vw, 60px); margin-top: 50px">
+          Retratos & <span class="rt">Lifestyle</span>
+        </h2>
+        <div class="pk" id="pk1"></div>
+        <h2 style="font-size: clamp(34px, 5vw, 60px)">
+          Casamentos & <span class="rt">Pré-wedding</span>
+        </h2>
+        <div class="pk" id="pk2"></div>
+        <h2 style="font-size: clamp(34px, 5vw, 60px); text-align: center; margin-top: 70px">
+          Condições de pagamento
+        </h2>
+        <div class="pay">
+          <div>
+            <h3>À vista</h3>
+            <p id="pv">No PIX, transferência bancária ou dinheiro.</p>
+          </div>
+          <div>
+            <h3>Parcelado</h3>
+            <p id="pp">Com juros da maquininha. Enviamos um link de pagamento.</p>
+          </div>
+        </div>
+        <div class="st">
+          <div><b>01</b>Você chama no WhatsApp e escolhe o pacote.</div>
+          <div><b>02</b>Combinamos local, data e o clima das fotos.</div>
+          <div><b>03</b>Você recebe as fotos finais, editadas com carinho.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fin" id="contato">
+      <div class="w">
+        <span class="serif" style="font-size: 13px">VAMOS FOTOGRAFAR?</span>
+        <h2 style="margin: 14px 0">Let's create something beautiful together.</h2>
+        <p>Conte o que você imagina e eu respondo direto no WhatsApp.</p>
+        <form id="f">
+          <input id="n" placeholder="Seu nome" required /><select id="s">
+            <option>Retratos & Lifestyle – Básico (R$ 400)</option>
+            <option>Retratos & Lifestyle – Médio (R$ 650)</option>
+            <option>Retratos & Lifestyle – Premium (R$ 1.100)</option>
+            <option>Pré-wedding (a partir de R$ 700)</option>
+            <option>Cartório (a partir de R$ 500)</option>
+            <option>Casamento (a partir de R$ 750)</option>
+            <option>Ainda não sei, quero conversar</option></select
+          ><input id="d" placeholder="Data ou período desejado (opcional)" /><button
+            class="btn"
+            type="submit"
+          >
+            Enviar pelo WhatsApp
+          </button>
+        </form>
+        <p id="ct" style="margin-top: 26px; font-size: 14px">
+          (18) 99101-7888 · okubo.naoki00@gmail.com ·
+          <a href="https://instagram.com/okubofoto" target="_blank" rel="noopener">@okubofoto</a>
+        </p>
+      </div>
+    </section>
+    <footer>© 2026 OKUBO — Narrativas Visuais · Presidente Prudente e região</footer>
+    <a
+      class="btn wa"
+      href="https://wa.me/5518991017788?text=Ol%C3%A1%2C%20Naoki!%20Vi%20seu%20site%20e%20quero%20fotografar."
+      target="_blank"
+      rel="noopener"
+      >WhatsApp</a
+    >
+
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+      <button class="lb-x" type="button" aria-label="Fechar">×</button
+      ><button class="lb-nav lb-prev" type="button" aria-label="Foto anterior">‹</button>
+      <figure>
+        <img id="lb-img" alt="" />
+        <figcaption id="lb-cap"></figcaption>
+      </figure>
+      <button class="lb-nav lb-next" type="button" aria-label="Próxima foto">›</button>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>

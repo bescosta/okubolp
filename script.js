@@ -142,7 +142,7 @@ function render(m) {
     esc(m.tel) +
     " · " +
     esc(m.email) +
-    ' · <a href="https://instagram.com/' +
+    ' · <a href="https://instagram.com/okubofoto/?hl=pt-br~' +
     esc(m.ig) +
     '" target="_blank" rel="noopener">@' +
     esc(m.ig) +

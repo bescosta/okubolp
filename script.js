@@ -25,7 +25,7 @@ const IMG = {
   p005: "assets/p005.jpg",
   p027: "assets/p027.jpg",
 };
-const SANITY = { projectId: "SEU_PROJECT_ID", dataset: "production" };
+const SANITY = { projectId: "jgjyjyib", dataset: "production" };
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) =>
@@ -35,7 +35,7 @@ const esc = (s) =>
   );
 const bg = (u) => 'url("' + String(u).replace(/"/g, "%22") + '")';
 const brl = (n) => "R$ " + Number(n).toLocaleString("pt-BR");
-let WA = "5518991017788";
+let WA = "5518991017888";
 $$("[data-k]").forEach((e) => (e.style.backgroundImage = bg(IMG[e.dataset.k])));
 const D = {
   tag: "Fotografar é guardar aquilo que o tempo inevitavelmente leva.",
@@ -44,7 +44,7 @@ const D = {
   sf: [IMG.o002, IMG.o001],
   hf: IMG.hero,
   tel: "(18) 99101-7888",
-  wa: "5518991017788",
+  wa: "5518991017888",
   email: "okubo.naoki00@gmail.com",
   ig: "okubofoto",
   pv: "No PIX, transferência bancária ou dinheiro.",

@@ -270,6 +270,7 @@ const im = (u, w) => u + "?w=" + w + "&auto=format";
       m.gal = x.g
         .filter((o) => o.foto)
         .map((o) => ({ u: im(o.foto, 900), c: o.categoria, a: o.alt || "Foto do portfólio" }));
+        m.wa = "5518991017888";
     render(m);
   } catch (e) {}
 })();
